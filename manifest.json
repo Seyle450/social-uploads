@@ -1,0 +1,83 @@
+[
+  {
+    "file": "ew-03a-01-33b3af2a1b3b0832.png",
+    "reel": "ew-03a-01",
+    "added": "2026-12-27T21:18:52.336Z",
+    "bytes": 992900,
+    "sha1": "8737aaae9b9b0ca3cb28e8b55ffbc2d975fe79cc",
+    "quelle": "ew-03a-01",
+    "behaltenBis": "2027-02-20"
+  },
+  {
+    "file": "ew-03a-02-b56bfd3f1777dc16.png",
+    "reel": "ew-03a-02",
+    "added": "2026-12-27T21:18:52.340Z",
+    "bytes": 1260052,
+    "sha1": "38759ed13bbdf4293d8d507660e69a919d7d2bb6",
+    "quelle": "ew-03a-02",
+    "behaltenBis": "2027-02-20"
+  },
+  {
+    "file": "ew-03a-03-aaa4b3e40b90023e.png",
+    "reel": "ew-03a-03",
+    "added": "2026-12-27T21:18:52.343Z",
+    "bytes": 1177524,
+    "sha1": "803d694dd694fe357b0b1d304223c83e1ebca38b",
+    "quelle": "ew-03a-03",
+    "behaltenBis": "2027-02-20"
+  },
+  {
+    "file": "ew-03a-04-b34c8bf7db7ab8ba.png",
+    "reel": "ew-03a-04",
+    "added": "2026-12-27T21:18:52.346Z",
+    "bytes": 1105711,
+    "sha1": "e477ab05e71d6a602b4bd3f4eb511f45db0725d0",
+    "quelle": "ew-03a-04",
+    "behaltenBis": "2027-02-20"
+  },
+  {
+    "file": "ew-03a-05-64ca3fd0380d5631.png",
+    "reel": "ew-03a-05",
+    "added": "2026-12-27T21:18:52.349Z",
+    "bytes": 936318,
+    "sha1": "dc623fc2b828aaaf234358bc06d54839675499ee",
+    "quelle": "ew-03a-05",
+    "behaltenBis": "2027-02-20"
+  },
+  {
+    "file": "ew-03a-06-1caa1d8e7c5aad3f.png",
+    "reel": "ew-03a-06",
+    "added": "2026-12-27T21:18:52.352Z",
+    "bytes": 1010944,
+    "sha1": "0605f2bc15b4acc73809879d347c88cb5c705dd2",
+    "quelle": "ew-03a-06",
+    "behaltenBis": "2027-02-20"
+  },
+  {
+    "file": "ew-03a-07-28100ac55a0b7156.png",
+    "reel": "ew-03a-07",
+    "added": "2026-12-27T21:18:52.354Z",
+    "bytes": 578624,
+    "sha1": "face492622ea87ffc8abd4f6c8a0fb3fe95ce6ff",
+    "quelle": "ew-03a-07",
+    "behaltenBis": "2027-02-20"
+  },
+  {
+    "file": "ew-03a-08-922decdc1bc7745e.png",
+    "reel": "ew-03a-08",
+    "added": "2026-12-27T21:18:52.357Z",
+    "bytes": 1021958,
+    "sha1": "1e387ce0c16a5213f56c61e9c2e2676057fd0328",
+    "quelle": "ew-03a-08",
+    "behaltenBis": "2027-02-20"
+  },
+  {
+    "file": "ew-03a-09-cb9176693fac4c38.png",
+    "reel": "ew-03a-09",
+    "added": "2026-12-27T21:18:52.359Z",
+    "bytes": 781326,
+    "sha1": "a562af1e0242d2f6144541ec62e72c9a93368586",
+    "quelle": "ew-03a-09",
+    "behaltenBis": "2027-02-20"
+  }
+]
