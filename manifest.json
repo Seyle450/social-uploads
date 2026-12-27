@@ -124,5 +124,50 @@
     "sha1": "e6f665ba2b60f9461b5f51497f37713ed10d3bac",
     "quelle": "ew-05",
     "behaltenBis": "2027-02-20"
+  },
+  {
+    "file": "ew-06-a09e4bbcfbebe3ef.mp4",
+    "reel": "ew-06",
+    "added": "2026-12-27T21:23:15.093Z",
+    "bytes": 47841602,
+    "sha1": "141c3d024f91fc722469af31dc6dcfe2138f9385",
+    "quelle": "ew-06",
+    "behaltenBis": "2027-02-20"
+  },
+  {
+    "file": "ew-07-7faa9291a46def02.mp4",
+    "reel": "ew-07",
+    "added": "2026-12-27T21:23:15.147Z",
+    "bytes": 45279773,
+    "sha1": "48c5cd9b6d5088a8c57029797d9611eaa13bbd0b",
+    "quelle": "ew-07",
+    "behaltenBis": "2027-02-20"
+  },
+  {
+    "file": "ew-08-4b2aec88ef1a2123.mp4",
+    "reel": "ew-08",
+    "added": "2026-12-27T21:23:15.198Z",
+    "bytes": 46588250,
+    "sha1": "f2e4685f34c865db517453a66d0a826c3e4cbc3f",
+    "quelle": "ew-08",
+    "behaltenBis": "2027-02-20"
+  },
+  {
+    "file": "ew-09-3f14acdfd7c1397a.mp4",
+    "reel": "ew-09",
+    "added": "2026-12-27T21:23:15.259Z",
+    "bytes": 47211175,
+    "sha1": "7c4fd9889346dc6ac0fbb686104399666ad75ec2",
+    "quelle": "ew-09",
+    "behaltenBis": "2027-02-20"
+  },
+  {
+    "file": "ew-10-a0530a21f20283c7.mp4",
+    "reel": "ew-10",
+    "added": "2026-12-27T21:23:15.311Z",
+    "bytes": 45694963,
+    "sha1": "32cc6e6c0b63ac86470e8385c38c3717405bbf83",
+    "quelle": "ew-10",
+    "behaltenBis": "2027-02-20"
   }
 ]
